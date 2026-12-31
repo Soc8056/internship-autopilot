@@ -1,0 +1,9 @@
+# Answers written for one company's question. Load with: python3 go.py answers
+# job: part of the job id.  q: how the question starts.  a: the answer.  For several tick boxes, put || between them.
+# - job: "gh:figma"
+#   q: "Why do you want to work"
+#   a: >-
+#     ...
+# To drop a job you can't truthfully finish:
+# - job: "gh:acme:123"
+#   skip: "asks for a language I don't speak"

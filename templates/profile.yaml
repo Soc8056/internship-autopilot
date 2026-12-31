@@ -1,0 +1,54 @@
+# Everything the autopilot is allowed to say about you. It never guesses: an empty line means
+# "hold the application and ask". Fill in every TODO. Only put things here that are true.
+identity: {first_name: TODO, last_name: TODO, full_name: TODO, preferred_name: TODO, email: TODO, phone: "TODO"}
+home: {city: TODO, state: TODO, state_full: TODO}   # where you live now, like {city: Denver, state: CO, state_full: Colorado}
+address: {street: "TODO", city: TODO, state: TODO, state_full: TODO, postal_code: "TODO", country: United States}   # where mail reaches you
+links: {linkedin: "", github: "", portfolio: "", website: ""}   # full https:// addresses; leave empty if you have none
+work_authorization:
+  authorized_to_work_us: null    # true or false
+  requires_sponsorship: null     # true if you will need a visa sponsored now or later (F-1 students usually do)
+  citizenship: ""                # "U.S. citizen", "U.S. permanent resident", "F-1 student", and so on
+
+degree_level: bachelor           # bachelor, associate, or master
+class_standing: TODO             # freshman, sophomore, junior or senior, right now
+education:
+  - {school: TODO, search_as: "", degree: "Bachelor of Arts", discipline: TODO, gpa: "", start_month: August, start_year: 0, end_year: 0}
+# search_as: what to type in a school list if the full name is not how forms spell it. Leave "" otherwise.
+major:
+  text: TODO                     # how you say it: Computer Science
+  minor: ""
+  dropdown: []                   # what to pick from a list of majors if yours is missing, best first. Patterns: ["computer", "engineering"]
+  lookup: []                     # the same, as plain words to type: ["Computer Engineering", "Engineering"]
+  counts_as: []                  # words that make "are you majoring in one of these?" a truthful yes: ["computer", "software"]
+
+experience: {current_title: "", current_employer: ""}   # your most recent job
+past_employers: []               # companies where "have you ever worked for us?" is not a No
+security_clearance: false
+
+# A second graduation date, only if both are really possible (for example, enough transfer credit to finish early).
+# Jobs that need the other date then get the matching resume. One company never sees both. Leave as null if you have one date.
+alt: null                        # {grad_term: "May 2028", class_standing: junior, rising: senior}
+
+ask:                             # forms ask these all the time, and only you know them
+  grad_term: TODO                # May 2029
+  gpa: null                      # "3.6", exactly as your transcript shows it
+  start_date: null               # "May 24, 2027": the first day you could start
+  end_date: null                 # "August 20, 2027": the last day you could work
+  pay_text: "Open to the standard rate for this internship"
+  permanent_state: null          # Colorado
+  over_18: null                  # true if you will be 18 when you start
+  relocate_ok: null              # true if you would move or commute for an in-person summer job
+  consents_ok: null              # true: may tick privacy notices and "my answers are true" boxes. Contracts always wait for you.
+  no_noncompete: null            # true: you have no non-compete or similar agreement
+  no_gov_ties: null              # true: neither you nor close family is a government official
+  no_company_ties: null          # true: no relatives or business conflicts at the companies you apply to
+
+schedule:
+  paused: false
+  first_day: "2020-01-01"        # the dashboard's chart starts here: set it to today
+  stop_after: "2027-05-15"       # stops looking after this day
+  start_hour: 0                  # 0 to 24 means around the clock while the computer is awake
+  end_hour: 24
+  per_check: 40                  # forms tested in the background every 15 minutes (sends nothing)
+  per_company: 2                 # most applications one company gets
+  goal: 100

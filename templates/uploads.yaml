@@ -1,0 +1,2 @@
+# Extra files a single form asks for. file is a path inside me/.
+# - {job: "gh:acme:123", q: "writing sample", file: files/writing-sample.pdf}

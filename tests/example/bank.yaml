@@ -1,0 +1,2 @@
+- match: "tell us (a (little|bit) )?about yourself"
+  answer: "I study computer science and economics, and I run the checkout desk at a library."

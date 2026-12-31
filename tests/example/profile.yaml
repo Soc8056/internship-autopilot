@@ -1,0 +1,18 @@
+# A made-up student, used by the tests.
+identity: {first_name: Riley, last_name: Example, full_name: Riley Example, preferred_name: Riley, email: riley@example.com, phone: "(555) 555-0142"}
+home: {city: Denver, state: CO, state_full: Colorado}
+address: {street: "12 College Ave", city: Ann Arbor, state: MI, state_full: Michigan, postal_code: "48104", country: United States}
+links: {linkedin: "https://www.linkedin.com/in/example", github: "https://github.com/example", portfolio: "https://example.com", website: "https://example.com"}
+work_authorization: {authorized_to_work_us: true, requires_sponsorship: false, citizenship: U.S. citizen}
+degree_level: bachelor
+class_standing: sophomore
+education:
+  - {school: University of Michigan, search_as: "University of Michigan", degree: "Bachelor of Science", discipline: Computer Science, gpa: "", start_month: August, start_year: 2025, end_year: 2029}
+major: {text: Computer Science, minor: Economics, dropdown: ["computer", "engineering"], lookup: ["Computer Engineering", "Engineering"], counts_as: ["computer", "software", "economics"]}
+experience: {current_title: Library Assistant, current_employer: Example Library}
+past_employers: [Example Library]
+security_clearance: false
+alt: {grad_term: "May 2028", class_standing: junior, rising: senior}
+ask: {grad_term: "May 2029", gpa: "3.52", start_date: "May 24, 2027", end_date: "August 20, 2027", pay_text: "Open to the standard rate for this internship", permanent_state: Colorado,
+      over_18: true, relocate_ok: true, consents_ok: true, no_noncompete: true, no_gov_ties: true, no_company_ties: true}
+schedule: {paused: false, first_day: "2026-12-30", stop_after: "2027-05-15", start_hour: 0, end_hour: 24, per_check: 40, per_company: 2, goal: 100}

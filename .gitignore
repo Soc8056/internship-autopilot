@@ -1,0 +1,6 @@
+# Everything about you. Never commit this folder.
+me/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

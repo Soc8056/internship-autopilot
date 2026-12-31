@@ -1,0 +1,12 @@
+# What to look for. Paths come from data/paths.yaml, best first. resume: which folder in me/resumes/ to send.
+year: 2027                       # the summer you want
+paths:
+  - {name: TODO, resume: main}
+  # - {name: Product, resume: main}
+  # Your own: - {name: Fragrance, resume: main, match: 'fragrance|beauty|cosmetic\w*'}
+exclude: ""                      # words in a title that always rule it out: 'sales|insurance'
+cities: []                       # favorites, best first: [{name: New York, match: 'new york|nyc|brooklyn'}, {name: Chicago}]
+only_these_cities: false         # true pushes everywhere else to the bottom of the pile
+remote_ok: true
+dream_companies: []              # find each with: python3 go.py lookup "Company"   then paste its line:
+  # - {ats: gh, board: figma}

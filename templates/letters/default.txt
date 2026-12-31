@@ -1,0 +1,11 @@
+Dear {company} team,
+
+I'm applying for the {role} role.
+
+TODO: two or three short paragraphs about real things you did, taken from story.md. This one letter goes to every company, so nothing in it may be about a particular company.
+
+Thank you for reading.
+
+TODO name
+TODO phone
+TODO email

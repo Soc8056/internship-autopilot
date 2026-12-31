@@ -1,0 +1,77 @@
+# Kinds of internships the finder can look for. me/search.yaml picks from these by name, or defines its own.
+# match: the title counts as this path.   core: the title clearly belongs to this path (used to keep other fields' roles out).
+# not: never this path, even if match hits. All are regular expressions, checked against the job title only.
+Software:
+  match: 'software|swe|back-?end|front-?end|full[- ]?stack|web developer|mobile|ios|android|devops|sre|infrastructure|platform engineer\w*|developer'
+  core: 'software|swe|back-?end|front-?end|full[- ]?stack|devops|sre|infrastructure|developer'
+Machine learning:
+  match: 'machine learning|ml|deep learning|computer vision|nlp|ai (engineer\w*|research\w*)|applied scien\w*|research (engineer\w*|scien\w*)'
+  core: 'machine learning|ml|rl|deep learning|computer vision|research (engineer\w*|scien\w*)|applied scien\w*'
+Data:
+  match: 'data (analy\w*|scien\w*|engineer\w*)|analytics|business intelligence|statistic\w*'
+  core: 'data (scien\w*|engineer\w*)|statistic\w*'
+Security:
+  match: 'security|cyber\w*|threat|trust (and|&) safety'
+  core: 'security engineer\w*|cyber\w*|penetration'
+Quant & trading:
+  match: 'quant\w*|trad(er|ing)'
+  core: 'quant\w*|trad(er|ing)'
+Hardware:
+  match: 'hardware|electrical|embedded|firmware|asic|rtl|fpga|silicon|circuit|photonics|optical|physical design|power'
+  core: 'hardware|electrical|embedded|firmware|asic|rtl|fpga|silicon|serdes|mixed-signal|digital (ic|design)|photonics|optical|physical design|verification'
+Mechanical & manufacturing:
+  match: 'mechanical|manufacturing|robotics?|aerospace|avionics|propulsion|thermal|controls|industrial engineer\w*|process engineer\w*|quality|test engineer\w*|materials'
+  core: 'mechanical|manufacturing|robotics?|aerospace|avionics|propulsion|thermal|controls|process engineer\w*|materials|harness'
+Civil & architecture:
+  match: 'civil|structural|construction|architectur\w*|estimat\w*|land|transportation|urban planning'
+  core: 'civil|structural|construction|estimat\w*|BIM'
+Biology & chemistry:
+  match: 'biolog\w*|chemi\w*|clinical|pharm\w*|lab|bioinformatics|genom\w*|agronom\w*|life sciences?'
+  core: 'biolog\w*|chemi\w*|clinical|pharm\w*|genom\w*|agronom\w*|nurs\w*'
+Design:
+  match: 'product design\w*|ux|ui|user experience|interaction design|visual design\w*|brand design\w*|graphic design\w*|design(er)?( intern| research)?|creative|motion|industrial design'
+  core: 'product design|ux|user experience|visual design\w*|graphic design\w*|brand design\w*|motion design\w*|interaction design'
+  not: 'design engineer\w*|product design engineer\w*|mechanical|electrical|hardware|asic|circuit|digital design|ic design|harness|aircraft|structural|interior|lighting|package|physical design'
+Research:
+  match: 'user research\w*|ux research\w*|design research|consumer insights|market research|research (analyst|intern|assistant)|policy research'
+  core: 'user research\w*|ux research\w*|consumer insights|market research'
+Product:
+  match: 'product manage\w*|product|apm|program manage\w*|project manage\w*'
+  core: 'product manage\w*|apm'
+  not: 'product (design\w* )?engineer\w*|product design\w*|product market\w*'
+AI & solutions:
+  match: 'ai (product|strategy|operations|solutions?|transformation|enablement|deployment|adoption|innovation|analyst|intern)|applied ai|solutions?|deployment|forward deployed|prompt|automation|gtm engineer'
+  core: 'applied ai|forward deployed|prompt|ai (strategy|operations|enablement|adoption)'
+Strategy & operations:
+  match: 'strateg\w*|bizops|business operations|operations|ops|business analyst|special projects|chief of staff|founder\w*|entrepreneur\w*|corporate development|business|general (?:summer )?intern\w*|summer intern(?:ship)? program'
+  core: 'strateg\w*|bizops|business operations|business analyst|chief of staff|corporate development'
+Consulting:
+  match: 'consult\w*|advisory|economic\w*|litigation'
+  core: 'consult\w*'
+Growth & marketing:
+  match: 'growth|marketing|gtm|go-to-market|partnerships?|business development|content|social|communications|brand|community|editorial|copy\w*|public relations|pr'
+  core: 'marketing|social media|communications|copywrit\w*|public relations'
+Sales:
+  match: 'sales|account (executive|manager|management)|customer success|sdr|bdr|revenue'
+  core: 'sales|account executive|sdr|bdr'
+Finance:
+  match: 'finance|fp&a|financial|investments?|venture|investing|private equity|investment banking|treasury|capital markets|summer analyst|analyst'
+  core: 'finance|fp&a|investment banking|private equity|treasury'
+Accounting:
+  match: 'accounting|accountant|tax|audit|actuar\w*|underwrit\w*'
+  core: 'accounting|accountant|tax|audit|actuar\w*|underwrit\w*'
+Law & policy:
+  match: 'legal|law|policy|compliance|regulatory|government affairs|public affairs|counsel\w*|risk'
+  core: 'legal|law|counsel\w*|compliance|government affairs'
+People & HR:
+  match: 'people|human resources|hr|talent|recruit\w*|learning (and|&) development'
+  core: 'human resources|hr|recruit\w*|talent'
+Media & journalism:
+  match: 'journalis\w*|editorial|video|film|production|photo\w*|audio|writer|writing|newsroom|podcast'
+  core: 'journalis\w*|newsroom|video|film|podcast'
+Supply chain:
+  match: 'supply chain|logistics|procurement|sourcing|inventory|warehouse|merchandis\w*|buying'
+  core: 'supply chain|logistics|procurement|warehouse|merchandis\w*'
+Nonprofit & education:
+  match: 'nonprofit|philanthrop\w*|education|curriculum|teach\w*|social impact|sustainability|esg|museum|curatorial'
+  core: 'philanthrop\w*|teach\w*|curriculum|curatorial'

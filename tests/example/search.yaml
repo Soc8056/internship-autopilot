@@ -1,0 +1,10 @@
+year: 2027
+paths:
+  - {name: Software, resume: main}
+  - {name: Product, resume: main}
+exclude: "insurance"
+cities: [{name: Chicago}, {name: New York, match: 'new york|nyc|brooklyn'}]
+only_these_cities: false
+remote_ok: true
+dream_companies:
+  - {ats: gh, board: figma}

@@ -1,0 +1,7 @@
+Dear {company} team,
+
+I am applying for the {role} role.
+
+This is a made-up letter for the tests.
+
+Riley Example

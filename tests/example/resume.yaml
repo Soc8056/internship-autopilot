@@ -1,0 +1,26 @@
+header: "Denver, CO | (555) 555-0142 | riley@example.com | github.com/example | example.com"
+education:
+  - {title: University of Michigan, org: "Bachelor of Science in Computer Science; minor in Economics; GPA: 3.52", dates: "Aug 2025 – May 2029 (Expected)"}
+alt_education: {dates: "Aug 2025 – May 2028 (Expected)"}
+activities: "Chess club, treasurer"
+interests: "Chess, long-distance cycling"
+blocks:
+  library:
+    title: Library Assistant
+    org: Example Library
+    dates: "Sep 2025 – Present"
+    b:
+      desk: "Ran the checkout desk and rewrote the lost-book process, which cut open cases from 40 to 12."
+  shelf:
+    title: Shelf, a Reading Tracker
+    org: github.com/example/shelf
+    dates: "2026"
+    b:
+      what: "Built a web app in Python and JavaScript that 30 classmates use to log what they read."
+extra: {Awards: "Dean's list, Fall 2025"}
+variants:
+  main:
+    summary: "Computer science student seeking a summer 2027 software internship."
+    experience: {library: [desk]}
+    projects: {shelf: [what]}
+    skills: {Tools: "Python, JavaScript, SQL, Git"}

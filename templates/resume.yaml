@@ -1,0 +1,29 @@
+# Optional: only if you want Claude to build your resume versions. Then run: python3 go.py resume
+# If you already have a PDF you like, skip this and save it as me/resumes/main/First-Last-Resume.pdf
+header: "City, ST | (555) 555-0100 | you@example.com | linkedin.com/in/you | github.com/you"
+education:
+  - {title: Your University, org: "Bachelor of Arts in Your Major; GPA: 3.6", dates: "Aug 2025 – May 2029 (Expected)"}
+# alt_education: {dates: "Aug 2025 – May 2028 (Expected)"}     only if profile.yaml has an alt graduation date
+activities: "Club, role; award"
+interests: "Three real ones"
+blocks:                          # everything you could list; each version below picks from these
+  job1:
+    title: Job Title
+    org: Company
+    dates: "Jun 2026 – Aug 2026"
+    b:                           # one line each: what you did, how, what happened. Only numbers you can back up.
+      first: "Did a specific thing with a specific tool, which had this result."
+  project1:
+    title: Project Name
+    org: github.com/you/project
+    dates: "2026"
+    b:
+      what: "Built this for these people."
+extra: {}                        # more sections: {Publication: "...", Awards: "..."}
+variants:                        # one resume per entry; the names are what search.yaml's resume: points to
+  main:
+    summary: "Who you are and what you want, in two lines."
+    coursework: ""
+    experience: {job1: [first]}
+    projects: {project1: [what]}
+    skills: {Tools: "Real ones, separated by commas"}
